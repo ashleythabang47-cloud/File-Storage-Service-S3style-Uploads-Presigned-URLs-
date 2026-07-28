@@ -12,13 +12,13 @@ An S3-style file storage backend built with **Spring Boot 3**, featuring **multi
 
 | Feature | Description |
 |---------|-------------|
-| 📤 **Multipart Upload** | Upload files up to 100MB via HTTP multipart |
-| 📥 **Streaming Download** | Files streamed directly from disk — no memory loading |
-| 🔐 **Presigned URLs** | Generate time-limited, token-secured share links |
-| ✅ **SHA-256 Checksum** | Integrity verification on every upload |
-| 🗂️ **File Metadata** | Store description, content type, size, expiry |
-| 🌍 **Public/Private** | Toggle public access per file |
-| 🐳 **Docker Ready** | Multi-stage Dockerfile with volume mount |
+|  **Multipart Upload** | Upload files up to 100MB via HTTP multipart |
+|  **Streaming Download** | Files streamed directly from disk — no memory loading |
+|  **Presigned URLs** | Generate time-limited, token-secured share links |
+|  **SHA-256 Checksum** | Integrity verification on every upload |
+|  **File Metadata** | Store description, content type, size, expiry |
+|  **Public/Private** | Toggle public access per file |
+|  **Docker Ready** | Multi-stage Dockerfile with volume mount |
 
 ---
 
